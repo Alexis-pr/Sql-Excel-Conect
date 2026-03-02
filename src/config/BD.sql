@@ -278,3 +278,5 @@ Respuesta: MongoDB es ideal para logs porque su esquema flexible permite guardar
 fijas — no importa si el dato es de students o courses, el mismo documento lo almacena. Además es muy rápido para 
 escrituras masivas de logs. 
 PostgreSQL en cambio es mejor para datos relacionales estructurados como los del negocio. 🙂
+
+TODO QUEDO GAURDADOOOOO
