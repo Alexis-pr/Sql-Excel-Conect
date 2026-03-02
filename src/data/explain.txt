@@ -1,0 +1,45 @@
+Entonces analizo el excel y comienzo a realizar la separación de los datos para crear las tablas y quedan de la siguiente manera
+
+
+estudiante
+-----
+id - (pk)
+nombre - varchar
+correo - unique
+telefono - varchar
+
+###################
+profesor
+-----
+id-(pk)
+nombre - varchar
+
+###################
+categoria
+--------
+id - (pk)
+nombre - varchar
+
+##################
+curso
+----
+id - (pk)
+nombre -varchar
+precio - numeric
+profesor_id (FK)    
+categoria_id (FK)
+###################
+
+sede
+-------
+id - pk
+nombre - varchar
+#####################
+inscripcion
+------
+id -(pk)
+estudiante_id (FK)
+curso_id (FK)
+sede_id (FK)
+fecha date
+nota int

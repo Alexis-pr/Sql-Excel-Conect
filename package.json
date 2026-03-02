@@ -1,0 +1,29 @@
+{
+  "name": "sql-excel-conect",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexis-pr/Sql-Excel-Conect.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Alexis-pr/Sql-Excel-Conect/issues"
+  },
+  "homepage": "https://github.com/Alexis-pr/Sql-Excel-Conect#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3",
+    "pg": "^8.19.0",
+    "xlsx": "^0.18.5"
+  }
+}
